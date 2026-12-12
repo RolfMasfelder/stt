@@ -20,7 +20,7 @@ dependencies = [
     "psycopg[binary]==3.3.9",
     "python-dotenv==1.2.4",
     "boto3>=1.44.18",
-    "cryptography>=50.0.2",
+    "cryptography>=51.0.0",
     "requests==2.34.2",
 ]
 
